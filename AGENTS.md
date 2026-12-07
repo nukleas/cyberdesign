@@ -66,3 +66,7 @@ Gitignored internal reference material only. Never commit or depend on them.
 
 - [`packages/cyberdesign/CLAUDE.md`](./packages/cyberdesign/CLAUDE.md) — CSS conventions
 - [`packages/react-cyberdesign/AGENTS.md`](./packages/react-cyberdesign/AGENTS.md) — React conventions
+
+## UI and copy
+
+Apply [docs/ui-smells.md](./docs/ui-smells.md) to any UI, styling, or user-facing copy, including CLI output and READMEs. Glow, neon, scanlines, and monospace labels are part of this system when they carry state, hierarchy, or the next action.
